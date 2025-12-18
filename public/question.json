@@ -1,0 +1,101 @@
+[
+    {
+        "courseId": "674ea4da611887aef721648d",
+        "courseName": "Sin",
+        "questions": [
+            {
+                "que": "Which of the following is not a keyword in Java?",
+                "option": [
+                    "class",
+                    "interface",
+                    "extends",
+                    "implement"
+                ]
+            },
+            {
+                "que": "Java is a ___ language.",
+                "option": [
+                    "procedural",
+                    "object-oriented",
+                    "functional",
+                    "markup"
+                ]
+            },
+            {
+                "que": "Which method can be used to find the length of a string in Java?",
+                "option": [
+                    "length()",
+                    "size()",
+                    "getLength()",
+                    "len()"
+                ]
+            }
+        ]
+    },
+    {
+        "courseId": "674ea4da611887aef721648e",
+        "courseName": "Cos",
+        "questions": [
+            {
+                "que": "What is the output of print(2 ** 3)?",
+                "option": [
+                    "6",
+                    "8",
+                    "9",
+                    "12"
+                ]
+            },
+            {
+                "que": "Which keyword is used to create a function in Python?",
+                "option": [
+                    "function",
+                    "def",
+                    "fun",
+                    "create"
+                ]
+            },
+            {
+                "que": "What data type is the object below? \nL = [1, 23, 'hello', 1]",
+                "option": [
+                    "dictionary",
+                    "tuple",
+                    "list",
+                    "array"
+                ]
+            }
+        ]
+    },
+    {
+        "courseId": "674ea4da611887aef721648f",
+        "courseName": "Tan",
+        "questions": [
+            {
+                "que": "Which of the following is the correct syntax for declaring a variable in C++?",
+                "option": [
+                    "int num;",
+                    "num int;",
+                    "integer num;",
+                    "int num = "
+                ]
+            },
+            {
+                "que": "Who created C++?",
+                "option": [
+                    "Bjarne Stroustrup",
+                    "Dennis Ritchie",
+                    "James Gosling",
+                    "Guido van Rossum"
+                ]
+            },
+            {
+                "que": "Which of the following is used to define a macro in C++?",
+                "option": [
+                    "#macro",
+                    "#define",
+                    "#include",
+                    "#ifndef"
+                ]
+            }
+        ]
+    }
+]
